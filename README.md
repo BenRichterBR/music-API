@@ -3,8 +3,8 @@ This project showcases my prowess with ReactJS, ExpressJS, API calls, and JWT-ba
 
 ## Installation Guide
 1. clone this repository to your local device
-2. inside capstone-project/backend/ run `npm install` then `npm start`
-3. inside capstone-project/frontend/ run `npm install` then `npm run dev`
+2. inside backend/ run `npm install` then `npm start`
+3. inside frontend/ run `npm install` then `npm run dev`
 4. open http://localhost:5173 in your browser
 
 ## Usage Guide
