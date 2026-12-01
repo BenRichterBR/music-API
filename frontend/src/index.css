@@ -1,0 +1,61 @@
+#root {
+    display: flex;
+    justify-content: center;
+}
+
+.main-display {
+    padding-top: 10rem;
+    margin: auto;
+}
+
+.result-card {
+    display: flex;
+    justify-content: center;
+}
+
+.img-class {
+    margin-top: 1em;
+    margin-bottom: 1em;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.description {
+    overflow: scroll;
+}
+
+.button-list-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.favs-btn {
+    margin-left: 3rem;
+    margin-right: 3rem;
+}
+
+.favs-class {
+    display: flex;
+    align-items: center;
+}
+
+.result-card {
+    margin: auto;
+}
+
+.snarky-comment-box { 
+  height: 200px;
+  position: relative;
+}
+
+.snarky-comment {
+  margin: 0;
+  margin-top: 100px;
+  width: 40rem;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+}
